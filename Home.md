@@ -2,7 +2,7 @@ Good morning, good afternoon and good night!
 
 Today I'm bringing for the first time a very simple store plugin for Minecraft servers.
 
-The cmLoja consists of creating stores using boards, such as the ChestShop plugin.
+The cmLoja consists of creating stores using signs, such as the ChestShop plugin.
 
 Both staff and players can create stores, so just have the permissions!
 
@@ -19,7 +19,7 @@ Both staff and players can create stores, so just have the permissions!
 
 ☛ /geraritem
 
-➤ Generates some custom item to add on sale using the board.
+➤ Generates some custom item to add on sale using the sign.
 
 ✦ Permissions ✦
 
