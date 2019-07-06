@@ -7,16 +7,14 @@ The cmLoja consists of creating stores using signs, such as the ChestShop plugin
 Both staff and players can create stores, so just have the permissions!
 
 
-✦ Test the versions ✦
+✦ **Tested in the versions** ✦
 
 ● 1.13x, 1.12x, 1.11x, 1.10x, 1.9x, 1.8x
 
 
-✦ Plugin Video ✦
+✦ **Plugin Video** ✦
 ● [Plugin Video cmLoja](https://youtu.be/Dklc07uynfg)
 
-✦ Messages Config ✦
-● [Config of plugin](https://pastebin.com/T2bkg1g7)
 
 ✦ Events for programmers ✦
 
